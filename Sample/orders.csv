@@ -1,0 +1,7 @@
+order_id,customer_name,email,status,delivery_date,total_amount
+ORD-1001,Ali Khan,ali@example.com,Processing,2026-05-15,49.99
+ORD-1002,Sara Ahmed,sara@example.com,Shipped,2026-05-14,89.50
+ORD-1003,John Smith,john@example.com,Delivered,2026-05-10,120.00
+ORD-1004,Ayesha Noor,ayesha@example.com,Cancelled,N/A,35.00
+ORD-1005,Ahmed Raza,ahmed@example.com,Delayed,2026-05-20,75.25
+ORD-1006,Fatima Noor,fatima@example.com,Out for Delivery,2026-05-13,99.99

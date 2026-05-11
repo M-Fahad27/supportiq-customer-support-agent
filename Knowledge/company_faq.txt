@@ -1,0 +1,13 @@
+Company FAQ
+
+Support hours are Monday to Friday, 9 AM to 6 PM.
+
+Customers can contact support through chat, email, or support ticket.
+
+Order status can be checked using a valid order ID.
+
+A valid order ID usually looks like ORD-1001.
+
+For billing issues, duplicate charges, refund problems, or payment failures, create a support ticket.
+
+For angry, frustrated, or urgent customers, apologize and escalate the issue to a human support agent.
