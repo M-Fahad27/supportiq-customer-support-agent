@@ -1,0 +1,39 @@
+services:
+  supportiq:
+    build: .
+    container_name: supportiq-app
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      - qdrant
+      - ollama
+    volumes:
+      - ./Knowledge:/app/Knowledge
+      - ./Sample:/app/Sample
+      - ./tickets:/app/tickets
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: supportiq-qdrant
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:6333:6333"
+      - "127.0.0.1:6334:6334"
+    volumes:
+      - qdrant_storage:/qdrant/storage
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: supportiq-ollama
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama_storage:/root/.ollama
+
+volumes:
+  qdrant_storage:
+  ollama_storage:
